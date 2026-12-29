@@ -1,0 +1,1 @@
+{"date":"2026-12-29","errors":[{"announced":null,"code":"resolution_failure","item_index":6,"message":"paper metadata resolution failed; retained the known DOI (OpenAlex DOI metadata unavailable)","source":"scholar_alert","stage":"resolve"}],"new":["arxiv:2612.39786","arxiv:2612.40766","arxiv:2612.41159"],"updated":["arxiv:2612.39802","arxiv:2612.40804","arxiv:2612.41027"]}
